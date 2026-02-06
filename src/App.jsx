@@ -37,16 +37,16 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-50 via-rose-50 to-pink-50 relative overflow-hidden">
+    <div className="min-h-screen bg-linear-to-br from-purple-50 via-rose-50 to-pink-50 relative overflow-hidden">
       {/* Animated rose petals */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        {[...Array(15)].map((_, i) => (
+        {[...Array(38)].map((_, i) => (
           <div
             key={i}
             className="absolute animate-fall"
             style={{
               left: `${Math.random() * 100}%`,
-              animationDelay: `${Math.random() * 5}s`,
+              
               animationDuration: `${10 + Math.random() * 10}s`,
               opacity: 0.3 + Math.random() * 0.4,
             }}
@@ -101,7 +101,7 @@ export default function App() {
                   className="group inline-flex items-center gap-3 bg-gradient-to-r from-rose-600 to-pink-500 text-white px-8 py-5 rounded-2xl text-lg font-semibold hover:shadow-2xl hover:shadow-rose-500/40 transition-all duration-300 hover:scale-105 hover:-translate-y-1"
                 >
                   <MessageCircle className="w-6 h-6" />
-                  Start Planning on WhatsApp
+                  Plan on WhatsApp
                   <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </a>
               </div>
